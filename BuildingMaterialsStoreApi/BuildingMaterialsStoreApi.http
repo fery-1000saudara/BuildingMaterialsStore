@@ -1,0 +1,6 @@
+@BuildingMaterialsStoreApi_HostAddress = http://localhost:5258
+
+GET {{BuildingMaterialsStoreApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
