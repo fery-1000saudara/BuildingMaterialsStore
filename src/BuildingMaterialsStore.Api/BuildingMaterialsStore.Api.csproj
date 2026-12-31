@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <UserSecretsId>1fab37b6-bce9-4a7d-b248-1fce4c062a28</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Scalar.AspNetCore" />
+    <ProjectReference Include="../BuildingMaterialsStore.Application/BuildingMaterialsStore.Application.csproj" />
+    <ProjectReference Include="../BuildingMaterialsStore.Infrastructure/BuildingMaterialsStore.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

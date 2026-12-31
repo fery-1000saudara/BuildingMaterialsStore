@@ -1,0 +1,48 @@
+@BuildingMaterialsStore_Api_HostAddress = http://localhost:5258
+
+### Register (requires SMTP)
+POST {{BuildingMaterialsStore_Api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Ayu Pratama",
+  "email": "ayu@example.com",
+  "password": "SecurePass123"
+}
+
+### Login (email must already be verified)
+POST {{BuildingMaterialsStore_Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "ayu@example.com",
+  "password": "SecurePass123"
+}
+
+### Verify email (normally opened from the email link)
+GET {{BuildingMaterialsStore_Api_HostAddress}}/api/auth/verify-email?userId=USER_ID&token=URL_ENCODED_TOKEN
+Accept: application/json
+
+### Request a password reset (requires SMTP for eligible accounts)
+POST {{BuildingMaterialsStore_Api_HostAddress}}/api/auth/forgot-password
+Content-Type: application/json
+
+{
+  "email": "ayu@example.com"
+}
+
+### Reset password (token is included in the reset email link)
+POST {{BuildingMaterialsStore_Api_HostAddress}}/api/auth/reset-password
+Content-Type: application/json
+
+{
+  "userId": "USER_ID",
+  "token": "URL_ENCODED_TOKEN",
+  "newPassword": "AnotherSecurePass123"
+}
+
+### Health check
+GET {{BuildingMaterialsStore_Api_HostAddress}}/health
+Accept: application/json
+
+###
